@@ -8,7 +8,7 @@
 ## Android
 ![MainPage Android](https://github.com/cormacmchale/MobileGame/blob/master/wikiImages/Screenshot_20190416-104305.jpg)
 # Movement
-On Android the Spaceship is controlled by tilting the phone in whatever direction the User wished the ship to go. If you require the ship to move Just left then you must tilt the phone further in this direction otherwise you will get a diagonal movement. I think while playing this system becomes intuitive and fun and adds a sense of urgency to the extreme tilt. Just barely dodging an asteroid this way is rewarding.
+On Android the Spaceship is controlled by tilting the phone in whatever direction the User wishes the ship to go. If you require the ship to move just left then you must tilt the phone further in this direction otherwise you will get a diagonal movement. I think while playing this system becomes intuitive and fun and adds a sense of urgency to the extreme tilt. Just barely dodging an asteroid this way is rewarding.
 
 ***
 

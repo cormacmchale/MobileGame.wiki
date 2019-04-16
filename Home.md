@@ -19,3 +19,12 @@ On UWP the movement is made by clicking on part of the MainPage to assign a dire
 
 ***
 
+# When a player finally gets hit by an asteroid then the they will be shown the Top 5 scores ever achieved on the device. If it is a high enough score it will be placed on the score board. To play again the User just needs to press the back button and they will be navigated back to the start. I feel this adds a perfect flow of play for the user. Essentially the time you are most motivated to play is when you see the best scores! So you waste no time in getting back to playing.
+
+## Android
+![Score Android](https://github.com/cormacmchale/MobileGame/blob/master/wikiImages/Screenshot_20190416-104315.jpg)
+
+***
+## UWP
+![MainPage UWP](https://github.com/cormacmchale/MobileGame/blob/master/wikiImages/UWPscoreBoard.PNG)
+

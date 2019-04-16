@@ -1,7 +1,7 @@
 # Welcome to the MobileGame wiki!
 ## This is how the Game should Look/Play for the average user.
 
-# When you Launch the application on this is the Main Screen. It will contain the Player, which is a spaceship and will randomly spawn objects in the form of Asteroids which the player will have to avoid. Score is incremented in a linear fashion relative to the time that the player survives.
+# When you Launch the application this is the Main Screen. It will contain the Player, which is a spaceship and will randomly spawn objects in the form of Asteroids which the player will have to avoid. Score is incremented in a linear fashion relative to the time that the player survives.
 
 ***
 
